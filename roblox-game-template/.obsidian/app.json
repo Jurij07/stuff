@@ -1,0 +1,15 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "attachmentFolderPath": "05-Assets/Attachments",
+  "userIgnoreFilters": [
+    "src/",
+    "Packages/",
+    "ServerPackages/",
+    "DevPackages/",
+    "build/",
+    "node_modules/"
+  ]
+}

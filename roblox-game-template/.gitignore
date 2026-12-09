@@ -1,0 +1,25 @@
+# Obsidian – lokaler UI-Zustand (Einstellungen in .obsidian/ werden geteilt)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Rojo / Wally / Build
+Packages/
+ServerPackages/
+DevPackages/
+build/
+sourcemap.json
+
+# Place-Dateien – NUR ignorieren, wenn die Map nicht ausschließlich im Place lebt
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Claude Code – persönliche Einstellungen
+.claude/settings.local.json
+
+# System
+.DS_Store
+Thumbs.db
