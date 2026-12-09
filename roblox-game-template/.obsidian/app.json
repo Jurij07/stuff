@@ -3,7 +3,7 @@
   "newFileLocation": "current",
   "newLinkFormat": "shortest",
   "useMarkdownLinks": false,
-  "attachmentFolderPath": "05-Assets/Attachments",
+  "attachmentFolderPath": "04-Assets/Attachments",
   "userIgnoreFilters": [
     "src/",
     "Packages/",

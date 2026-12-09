@@ -3,13 +3,9 @@ type: focus
 updated: {{CREATED}}
 ---
 # Aktueller Fokus
+> Lädt Claude bei jedem Start. Kurz halten, am Session-Ende aktualisieren.
 
-> Wird bei jeder Claude-Session automatisch geladen (Import in `CLAUDE.md`).
-> **Kurz halten (< 30 Zeilen).** Am Ende jeder Session aktualisieren (`/devlog`). Alte Einträge löschen – die Historie steht im Devlog.
-
-## Meilenstein
-- Aktuell: M0 – Prototyp (siehe [[Roadmap]])
-- Ziel bis: TODO
+**Meilenstein:** M0 – Prototyp
 
 ## In Arbeit
 - [ ] TODO
@@ -17,8 +13,5 @@ updated: {{CREATED}}
 ## Als Nächstes
 - TODO
 
-## Blocker / offene Fragen
+## Blocker
 - keine
-
-## Zuletzt erledigt
-- Projekt aus Template angelegt
